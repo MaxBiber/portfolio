@@ -465,6 +465,16 @@ header {
   margin: 0 0.5em;
 }
 
+
+
 .social-list__link {
   padding: 0.5em;
+}
+
+.portfolio__item--contain {
+  background: #1f2a44;
+}
+.portfolio__item--contain .portfolio__img {
+  object-fit: contain;
+  padding: 1.5em;
 }
